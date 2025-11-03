@@ -1,0 +1,119 @@
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Livvic', sans-serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_logo {
+    margin-left: 120px;
+}
+
+.header_link {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: gray;
+}
+
+.header_list {
+    display: flex;
+    gap: 20px;
+}
+
+.service {
+    background-image: url(../images/65e22739b618c951e1ce7d8bb5bef9b5ff87114b\ \(2\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1440px;
+    height: 708px;
+}
+
+.service_title {
+    position: relative;
+    top: 100px;
+    left: 120px;
+    padding-top: 60px;
+    opacity: 1;
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #D77474;
+}
+.service__img--1{
+    position: relative;
+    top: 95px;
+    left: 480px;
+}
+.service_subtitle {
+    width: 422px;
+    height: 62px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 58px;
+    letter-spacing: 0%;
+    padding-left: 120px;
+}
+
+.service_text {
+    width: 512px;
+    height: 26px;
+    font-family: Libre Franklin;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    color: #6C6C6C;
+    padding-left: 120px;
+    padding-top: 20px;
+}
+
+.service_link {
+    width: 201px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 75px;
+    font-family: Fraunces 9pt;
+    font-weight: 900px;
+    font-size: 18px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #AC1313;
+    color: #fff;
+    margin-top: 30px;
+    margin-left: 120px;
+    text-transform: uppercase;
+}
+
+.service__img {
+    position: relative;
+    top: -600px;
+    left: 600px;
+}
